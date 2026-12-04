@@ -1,5 +1,13 @@
 [
   {
+    "id": "siggraph-asia-2026",
+    "date": "2026-12-04",
+    "date_basis": "event",
+    "text": "At ACM SIGGRAPH Asia 2026 in Kuala Lumpur (1–4 December), FIT-AWE members presented the Technical Paper IntentGaze by Xuning Hu and colleagues (delivered on site by Yichuan Zhang and Xinan Yan), while Hai-Ning Liang co-organized and spoke at the Surreality Mixed Reality art Birds of a Feather session and joined the panel at the Future of AI & XR workshop.",
+    "source": "https://asia.siggraph.org/2026/",
+    "source_label": "View conference ↗"
+  },
+  {
     "id": "paper-xr-window-placement-2026",
     "paper_id": "xr-window-placement-2026",
     "date": "2026-11-27",
