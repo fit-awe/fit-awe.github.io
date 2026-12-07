@@ -1339,6 +1339,246 @@
         }
       ]
     },
+    "images/gallery/icxr-2026-campus-group.png": {
+      "fingerprint": "dda89033fcefb0b735d2ea06ba30d28ed8a858d0c1b72794b8cda85885c2bc53",
+      "role": "hero",
+      "original_bytes": 1053288,
+      "width": 968,
+      "height": 725,
+      "variants": [
+        {
+          "path": "images/optimized/dda89033fcefb0b7-480.webp",
+          "width": 480,
+          "height": 360,
+          "bytes": 43064
+        },
+        {
+          "path": "images/optimized/dda89033fcefb0b7-960.webp",
+          "width": 960,
+          "height": 719,
+          "bytes": 122164
+        },
+        {
+          "path": "images/optimized/dda89033fcefb0b7-968.webp",
+          "width": 968,
+          "height": 725,
+          "bytes": 127656
+        }
+      ]
+    },
+    "images/gallery/icxr-2026-lab-tour.png": {
+      "fingerprint": "c48dced49272fbe6b022d86838d36dd3fac1d56277ee1ae4b3a14b410cc6c084",
+      "role": "hero",
+      "original_bytes": 866772,
+      "width": 968,
+      "height": 725,
+      "variants": [
+        {
+          "path": "images/optimized/c48dced49272fbe6-480.webp",
+          "width": 480,
+          "height": 360,
+          "bytes": 27500
+        },
+        {
+          "path": "images/optimized/c48dced49272fbe6-960.webp",
+          "width": 960,
+          "height": 719,
+          "bytes": 66776
+        },
+        {
+          "path": "images/optimized/c48dced49272fbe6-968.webp",
+          "width": 968,
+          "height": 725,
+          "bytes": 69998
+        }
+      ]
+    },
+    "images/gallery/icxr-2026-spatial-synthesis-panel.png": {
+      "fingerprint": "c24d735d3068d0dd0acba0c551ff0076bca3a23bb8ffd583d334638244358da0",
+      "role": "hero",
+      "original_bytes": 846128,
+      "width": 968,
+      "height": 725,
+      "variants": [
+        {
+          "path": "images/optimized/c24d735d3068d0dd-480.webp",
+          "width": 480,
+          "height": 360,
+          "bytes": 26822
+        },
+        {
+          "path": "images/optimized/c24d735d3068d0dd-960.webp",
+          "width": 960,
+          "height": 719,
+          "bytes": 69538
+        },
+        {
+          "path": "images/optimized/c24d735d3068d0dd-968.webp",
+          "width": 968,
+          "height": 725,
+          "bytes": 72846
+        }
+      ]
+    },
+    "images/gallery/iss-2026-award-rongkai-shi.png": {
+      "fingerprint": "649fdeac9aa5f5637200bf1f7fe7a8d77f2a0cffd6fbdbdcae9efa4ca66977ad",
+      "role": "hero",
+      "original_bytes": 289597,
+      "width": 462,
+      "height": 714,
+      "variants": [
+        {
+          "path": "images/optimized/649fdeac9aa5f563-462.webp",
+          "width": 462,
+          "height": 714,
+          "bytes": 19760
+        }
+      ]
+    },
+    "images/gallery/iss-2026-oral-rongkai-shi.png": {
+      "fingerprint": "71d6ec70e39ddbbc41815e7138e7e3d3a139bc0e9de229f23cd3816e53a8eb6f",
+      "role": "hero",
+      "original_bytes": 680638,
+      "width": 1280,
+      "height": 959,
+      "variants": [
+        {
+          "path": "images/optimized/71d6ec70e39ddbbc-480.webp",
+          "width": 480,
+          "height": 360,
+          "bytes": 16028
+        },
+        {
+          "path": "images/optimized/71d6ec70e39ddbbc-960.webp",
+          "width": 960,
+          "height": 719,
+          "bytes": 43434
+        },
+        {
+          "path": "images/optimized/71d6ec70e39ddbbc-1280.webp",
+          "width": 1280,
+          "height": 959,
+          "bytes": 62838
+        }
+      ]
+    },
+    "images/gallery/siggraph-asia-2026-ai-xr-workshop-panel.jpg": {
+      "fingerprint": "b61d37c0d1762c669d27f59482198bd772cf8b76715b5171e310c79c9f9b6ba0",
+      "role": "hero",
+      "original_bytes": 377060,
+      "width": 1427,
+      "height": 659,
+      "variants": [
+        {
+          "path": "images/optimized/b61d37c0d1762c66-480.webp",
+          "width": 480,
+          "height": 222,
+          "bytes": 22076
+        },
+        {
+          "path": "images/optimized/b61d37c0d1762c66-960.webp",
+          "width": 960,
+          "height": 443,
+          "bytes": 69332
+        },
+        {
+          "path": "images/optimized/b61d37c0d1762c66-1427.webp",
+          "width": 1427,
+          "height": 659,
+          "bytes": 146484
+        }
+      ]
+    },
+    "images/gallery/siggraph-asia-2026-cma-group.jpg": {
+      "fingerprint": "add765e4292b291ea26e9ff088d00ec54fbe732208b72d98854bce9b4644b839",
+      "role": "hero",
+      "original_bytes": 703240,
+      "width": 1427,
+      "height": 951,
+      "variants": [
+        {
+          "path": "images/optimized/add765e4292b291e-480.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 49374
+        },
+        {
+          "path": "images/optimized/add765e4292b291e-960.webp",
+          "width": 960,
+          "height": 640,
+          "bytes": 154726
+        },
+        {
+          "path": "images/optimized/add765e4292b291e-1427.webp",
+          "width": 1427,
+          "height": 951,
+          "bytes": 308394
+        }
+      ]
+    },
+    "images/gallery/siggraph-asia-2026-intentgaze-oral.jpg": {
+      "fingerprint": "0ba7a29a37f022bf214672b91cb136f01937055870c694b9e7099f98b0448f2f",
+      "role": "hero",
+      "original_bytes": 129369,
+      "width": 448,
+      "height": 598,
+      "variants": [
+        {
+          "path": "images/optimized/0ba7a29a37f022bf-448.webp",
+          "width": 448,
+          "height": 598,
+          "bytes": 60768
+        }
+      ]
+    },
+    "images/gallery/siggraph-asia-2026-intentgaze-poster.jpg": {
+      "fingerprint": "72fdc4c1f74b8452592801fb13ef3b4c2d816a533072c1b7ef26597d1e2422a2",
+      "role": "hero",
+      "original_bytes": 158699,
+      "width": 623,
+      "height": 467,
+      "variants": [
+        {
+          "path": "images/optimized/72fdc4c1f74b8452-480.webp",
+          "width": 480,
+          "height": 360,
+          "bytes": 45950
+        },
+        {
+          "path": "images/optimized/72fdc4c1f74b8452-623.webp",
+          "width": 623,
+          "height": 467,
+          "bytes": 75108
+        }
+      ]
+    },
+    "images/gallery/siggraph-asia-2026-surreality-bof-liang.jpg": {
+      "fingerprint": "ca61741bfd7d4f1e4aa12bde5ee763bdddfc0fee5a15ffd42862062955bb2b85",
+      "role": "hero",
+      "original_bytes": 130906,
+      "width": 1706,
+      "height": 1279,
+      "variants": [
+        {
+          "path": "images/optimized/ca61741bfd7d4f1e-480.webp",
+          "width": 480,
+          "height": 360,
+          "bytes": 15734
+        },
+        {
+          "path": "images/optimized/ca61741bfd7d4f1e-960.webp",
+          "width": 960,
+          "height": 720,
+          "bytes": 41116
+        },
+        {
+          "path": "images/optimized/ca61741bfd7d4f1e-1440.webp",
+          "width": 1440,
+          "height": 1080,
+          "bytes": 69612
+        }
+      ]
+    },
     "images/lab-group-indoor.jpg": {
       "fingerprint": "d6fa8b1596fce23381100222f9a8db808dfd9b4f11b41b009ec17ec6f95a297c",
       "role": "hero",
