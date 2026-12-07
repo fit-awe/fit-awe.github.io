@@ -56,7 +56,7 @@ def main():
     assert not s.select('.about-media .news-list'),(path,'updates still nested beneath the photo')
     assert len(s.select('.award-summary li'))==3,(path,'award preview missing')
     assert not s.select('.member-card,#newsid'),(path,'retired homepage members/sidebar')
-    assert len(s.select('[data-slide]'))==12 and s.select_one('[data-carousel]'),(path,'carousel missing')
+    assert len(s.select('[data-slide]'))==10 and s.select_one('[data-carousel]'),(path,'carousel missing')
     assert not s.select('[data-pause],.carousel-caption'),(path,'retired slideshow labels')
    if page in retired:
     redirect=s.select_one('meta[http-equiv="refresh"]');assert redirect,(path,'legacy redirect missing')

@@ -1366,60 +1366,6 @@
         }
       ]
     },
-    "images/gallery/icxr-2026-lab-tour.png": {
-      "fingerprint": "c48dced49272fbe6b022d86838d36dd3fac1d56277ee1ae4b3a14b410cc6c084",
-      "role": "hero",
-      "original_bytes": 866772,
-      "width": 968,
-      "height": 725,
-      "variants": [
-        {
-          "path": "images/optimized/c48dced49272fbe6-480.webp",
-          "width": 480,
-          "height": 360,
-          "bytes": 27500
-        },
-        {
-          "path": "images/optimized/c48dced49272fbe6-960.webp",
-          "width": 960,
-          "height": 719,
-          "bytes": 66776
-        },
-        {
-          "path": "images/optimized/c48dced49272fbe6-968.webp",
-          "width": 968,
-          "height": 725,
-          "bytes": 69998
-        }
-      ]
-    },
-    "images/gallery/icxr-2026-spatial-synthesis-panel.png": {
-      "fingerprint": "c24d735d3068d0dd0acba0c551ff0076bca3a23bb8ffd583d334638244358da0",
-      "role": "hero",
-      "original_bytes": 846128,
-      "width": 968,
-      "height": 725,
-      "variants": [
-        {
-          "path": "images/optimized/c24d735d3068d0dd-480.webp",
-          "width": 480,
-          "height": 360,
-          "bytes": 26822
-        },
-        {
-          "path": "images/optimized/c24d735d3068d0dd-960.webp",
-          "width": 960,
-          "height": 719,
-          "bytes": 69538
-        },
-        {
-          "path": "images/optimized/c24d735d3068d0dd-968.webp",
-          "width": 968,
-          "height": 725,
-          "bytes": 72846
-        }
-      ]
-    },
     "images/gallery/iss-2026-award-rongkai-shi.png": {
       "fingerprint": "73340442518a01ba2345f36851857fe911e519d9959df220d95c5c56161ce36d",
       "role": "hero",
