@@ -3,9 +3,19 @@
     "id": "siggraph-asia-2026",
     "date": "2026-12-04",
     "date_basis": "event",
-    "text": "At ACM SIGGRAPH Asia 2026 in Kuala Lumpur (1–4 December), FIT-AWE members presented the Technical Paper IntentGaze by Xuning Hu and colleagues (delivered on site by Yichuan Zhang and Xinan Yan), while Hai-Ning Liang co-organized and spoke at the Surreality Mixed Reality art Birds of a Feather session and joined the panel at the Future of AI & XR workshop.",
-    "source": "https://asia.siggraph.org/2026/",
-    "source_label": "View conference ↗"
+    "text": "At ACM SIGGRAPH Asia 2026 in Kuala Lumpur (1–4 December), FIT-AWE members presented the Technical Paper IntentGaze by Xuning Hu and colleagues (delivered on site by Yichuan Zhang and Xinan Yan), while Prof. Hai-Ning Liang served as a panel member at The Future of AI & XR workshop and helped Prof. Pan Hui organize and present at the Surreality mixed reality art Birds of a Feather session, paired with an on-site MR exhibition.",
+    "source": "https://dl.acm.org/doi/abs/10.1145/3842586",
+    "source_label": "IntentGaze paper ↗",
+    "extra_sources": [
+      {
+        "url": "https://dl.acm.org/doi/full/10.1145/3829341.3850002",
+        "label": "Workshop paper ↗"
+      },
+      {
+        "url": "https://asia.siggraph.org/2026/",
+        "label": "View conference ↗"
+      }
+    ]
   },
   {
     "id": "paper-xr-window-placement-2026",
