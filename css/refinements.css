@@ -98,10 +98,23 @@ button, input { border-radius: 4px; }
 .home-institutions { grid-area: institutions; display: flex; justify-content: center; border-top: 1px solid var(--line); padding-block: 28px 0; }
 .home-institutions .institution-logos { width: min(100%, 420px); margin-top: 0; gap: 36px; }
 .lab-carousel { position: absolute; inset: 0; min-width: 0; width: 100%; height: 100%; }
-.carousel-slides { height: 100%; background: var(--wash); overflow: hidden; }
-.carousel-slides figure { margin: 0; height: 100%; }
+.carousel-slides { position: relative; height: 100%; background: var(--wash); overflow: hidden; }
+.carousel-slides figure { position: absolute; inset: 0; margin: 0; height: 100%; opacity: 0; pointer-events: none; transition: opacity .55s ease; z-index: 0; }
+.carousel-slides figure.is-active { opacity: 1; pointer-events: auto; z-index: 1; }
 .carousel-slides img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: center 60%; }
 .carousel-slides .slide-center img { object-position: center center; }
+.carousel-btn { position: absolute; top: 50%; transform: translateY(-50%); z-index: 3; display: inline-flex; align-items: center; justify-content: center; width: 36px; height: 36px; min-height: 36px; padding: 0; border-radius: 50%; border: 1px solid rgba(0, 0, 0, .08); background: rgba(255, 255, 255, .78); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); color: var(--ink); opacity: .52; transition: opacity .22s ease, background-color .22s ease, transform .22s ease; }
+.carousel-prev { inset-inline-start: 10px; }
+.carousel-next { inset-inline-end: 10px; }
+html[dir='rtl'] .carousel-btn svg { transform: scaleX(-1); }
+.lab-carousel:hover .carousel-btn, .lab-carousel:focus-within .carousel-btn { opacity: .92; }
+.carousel-btn:hover { background: rgba(255, 255, 255, .96); opacity: 1; }
+.carousel-btn:active { transform: translateY(-50%) scale(.94); }
+.carousel-dots { position: absolute; left: 50%; bottom: 10px; transform: translateX(-50%); z-index: 3; display: inline-flex; align-items: center; gap: 6px; padding: 5px 9px; border-radius: 999px; background: rgba(0, 0, 0, .28); backdrop-filter: blur(4px); -webkit-backdrop-filter: blur(4px); }
+.carousel-dots:empty { display: none; }
+.carousel-dot { width: 6px; height: 6px; min-height: 0; padding: 0; border: 0; border-radius: 999px; background: rgba(255, 255, 255, .52); transition: width .28s ease, background-color .28s ease; }
+.carousel-dot:hover { background: rgba(255, 255, 255, .85); }
+.carousel-dot[aria-current='true'] { width: 18px; background: #fff; }
 .home-section { padding-block: 36px; border-top: 1px solid var(--line); }
 .section-heading { display: flex; align-items: baseline; justify-content: space-between; flex-wrap: wrap; gap: 8px 18px; margin-bottom: 25px; }
 .section-heading h2 { margin: 0; font-size: var(--text-section); }
@@ -259,9 +272,9 @@ html[dir='rtl'] .home-page { grid-template-columns: var(--updates-width) minmax(
  .about-hero { grid-template-columns: 1fr; gap: 24px; padding-bottom: 24px; }
  .about-heading { gap: 14px 24px; }
  .about-intro { font-size: 1.1875rem; }
- .lab-carousel { position: static; height: auto; }
+ .lab-carousel { position: relative; height: auto; }
  .carousel-slides { height: auto; aspect-ratio: 4 / 3; }
- .carousel-slides img { object-fit: contain; }
+ .carousel-slides img { object-fit: cover; }
  .home-section { padding-block: 28px; }
  .academic-overview { grid-template-columns: 1fr; gap: 32px; }
  .section-heading { gap: 8px 12px; margin-bottom: 22px; }
@@ -289,7 +302,8 @@ html[dir='rtl'] .home-page { grid-template-columns: var(--updates-width) minmax(
  .position-card { padding-block: 24px 4px; }
  .site-footer > div { align-items: flex-start; flex-direction: column; gap: 14px; }
 }
-@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+@media (hover: none) { .carousel-btn { opacity: .82; } }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .carousel-slides figure, .carousel-btn, .carousel-dot { transition: none; } }
 @media (max-width: 399px) {
  .collaborator-grid { grid-template-columns: 1fr; }
  .collaborator-photo { width: 132px; height: 132px; }
