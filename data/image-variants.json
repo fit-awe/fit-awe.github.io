@@ -4477,6 +4477,27 @@
         }
       ]
     },
+    "images/papers/immersee-2027.jpg": {
+      "fingerprint": "589b0db8195ccce0ab90cc20a0e546fb1b98faba906454e977ed170a9bebdfcd",
+      "role": "paper",
+      "original_bytes": 509458,
+      "width": 1951,
+      "height": 684,
+      "variants": [
+        {
+          "path": "images/optimized/589b0db8195ccce0-480.webp",
+          "width": 480,
+          "height": 168,
+          "bytes": 28262
+        },
+        {
+          "path": "images/optimized/589b0db8195ccce0-960.webp",
+          "width": 960,
+          "height": 337,
+          "bytes": 92138
+        }
+      ]
+    },
     "images/papers/row-across-time-2026.jpg": {
       "fingerprint": "f00b2eadd04dbeeef840c2418e566f7c3159414b662ad67783ad3a084e5f5f8a",
       "role": "paper",

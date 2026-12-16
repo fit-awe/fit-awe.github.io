@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01",
+  "updated": "2026-12-16",
   "sources": {
     "dblp": {
       "profile": "https://dblp.org/pid/55/1198.html",
@@ -28,6 +28,71 @@
     }
   },
   "publications": [
+    {
+      "id": "immersee-2027",
+      "title": "ImmerSee: Viewpoint-Adaptive Visual Enhancement for Point Cloud Perception in Virtual Reality",
+      "authors": [
+        "Fuqi Xie",
+        "Lixiang Zhao",
+        "Tobias Isenberg",
+        "Lijie Yao",
+        "Hai-Ning Liang",
+        "Lingyun Yu"
+      ],
+      "year": 2027,
+      "venue": "IEEE Transactions on Visualization and Computer Graphics",
+      "display_venue": "IEEE TVCG · PacificVis 2027",
+      "kind": "journal",
+      "status": "accepted",
+      "doi": "",
+      "url": "https://fit-awe.github.io/downloads/publication/papers/Xie-PacificVis27-ImmerSee.pdf",
+      "sources": [
+        "https://pacificvis2027.github.io/",
+        "https://osf.io/27vay"
+      ],
+      "urls": [
+        "https://fit-awe.github.io/downloads/publication/papers/Xie-PacificVis27-ImmerSee.pdf",
+        "https://osf.io/27vay"
+      ],
+      "topics": [
+        "interaction-tech"
+      ],
+      "image": {
+        "path": "images/papers/immersee-2027.jpg",
+        "kind": "figure-01",
+        "source": "https://fit-awe.github.io/downloads/publication/papers/Xie-PacificVis27-ImmerSee.pdf",
+        "page": 1,
+        "bbox": [
+          76.0,
+          129.0,
+          544.0,
+          293.0
+        ],
+        "caption": "Fig. 1: ImmerSee: three viewpoint-adaptive enhancement methods for multi-class point cloud data: STROKE, SURFACE, and HYBRID; examples are shown from the same viewing direction at far and close distances.",
+        "pdf_sha256": "e74be2b28f2b129644e898e0cd8000460098c644e162c9dd28f4e37ac7c41af1"
+      },
+      "pdf": "downloads/publication/papers/Xie-PacificVis27-ImmerSee.pdf",
+      "pdf_metadata": {
+        "path": "downloads/publication/papers/Xie-PacificVis27-ImmerSee.pdf",
+        "sha256": "e74be2b28f2b129644e898e0cd8000460098c644e162c9dd28f4e37ac7c41af1",
+        "original_sha256": "e74be2b28f2b129644e898e0cd8000460098c644e162c9dd28f4e37ac7c41af1",
+        "bytes": 21582608,
+        "pages": 11,
+        "source": "Author-provided accepted manuscript (public hosting authorized on 2026-12-16)",
+        "version": "acceptedVersion",
+        "document_kind": "article"
+      },
+      "oa_pdfs": [],
+      "download_label": "Xie-PacificVis27-ImmerSee",
+      "full_text_access": "public",
+      "event": "IEEE PacificVis 2027",
+      "event_start_date": "2027-04-19",
+      "event_end_date": "2027-04-22",
+      "event_date_source": "https://pacificvis2027.github.io/",
+      "bibtex": "@article{Xie2027ImmerSee,\n  author  = {Xie, Fuqi and Zhao, Lixiang and Isenberg, Tobias and Yao, Lijie and Liang, Hai-Ning and Yu, Lingyun},\n  title   = {{ImmerSee}: Viewpoint-Adaptive Visual Enhancement for Point Cloud Perception in Virtual Reality},\n  journal = {IEEE Transactions on Visualization and Computer Graphics},\n  year    = {2027},\n  note    = {Accepted for the IEEE PacificVis 2027 Journal Track; to appear in IEEE TVCG},\n  url     = {https://fit-awe.github.io/downloads/publication/papers/Xie-PacificVis27-ImmerSee.pdf}\n}\n",
+      "bibtex_file": "downloads/publication/papers/Xie-PacificVis27-ImmerSee.bib",
+      "catalog_added_on": "2026-12-16"
+    },
     {
       "id": "74b22478e4fe",
       "title": "3D-PV: Enhancing PV power prediction by modeling spatial uncertainty under dynamic shading conditions",

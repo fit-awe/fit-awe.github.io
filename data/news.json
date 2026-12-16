@@ -1,5 +1,20 @@
 [
   {
+    "id": "paper-immersee-2027",
+    "paper_id": "immersee-2027",
+    "date": "2026-12-16",
+    "date_basis": "announcement",
+    "text": "Fuqi Xie and colleagues, including FIT-AWE’s Hai-Ning Liang, had ImmerSee accepted at IEEE PacificVis 2027 for publication in IEEE TVCG, introducing viewpoint-adaptive visual enhancement for 3D point cloud perception in VR.",
+    "source": "https://fit-awe.github.io/publications/?q=Xie-PacificVis27-ImmerSee",
+    "source_label": "View publication ↗",
+    "extra_sources": [
+      {
+        "url": "https://pacificvis2027.github.io/",
+        "label": "View conference ↗"
+      }
+    ]
+  },
+  {
     "id": "siggraph-asia-2026",
     "date": "2026-12-04",
     "date_basis": "event",
