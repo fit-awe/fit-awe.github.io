@@ -4456,6 +4456,27 @@
         }
       ]
     },
+    "images/papers/gaze-multimodal-review-2027.jpg": {
+      "fingerprint": "c81614e515160efaf5373415745a45e8b05cc614e7e7d97181f427d2cb72e7ee",
+      "role": "paper",
+      "original_bytes": 127340,
+      "width": 860,
+      "height": 520,
+      "variants": [
+        {
+          "path": "images/optimized/c81614e515160efa-480.webp",
+          "width": 480,
+          "height": 290,
+          "bytes": 24456
+        },
+        {
+          "path": "images/optimized/c81614e515160efa-860.webp",
+          "width": 860,
+          "height": 520,
+          "bytes": 55534
+        }
+      ]
+    },
     "images/papers/heritage-codesign-2026.jpg": {
       "fingerprint": "643795de7fc16ab88ec07fb42acf204db05ef3b7ac4d343131a6aeb1d0fdc0c4",
       "role": "paper",
@@ -4558,6 +4579,48 @@
           "width": 960,
           "height": 824,
           "bytes": 72930
+        }
+      ]
+    },
+    "images/papers/social-ai-blv-vr-exhibitions-2027.jpg": {
+      "fingerprint": "4b493780786aace6abe90c79417cbffd644f6492bc544bf38b19fb8d7af3ba57",
+      "role": "paper",
+      "original_bytes": 115618,
+      "width": 1354,
+      "height": 393,
+      "variants": [
+        {
+          "path": "images/optimized/4b493780786aace6-480.webp",
+          "width": 480,
+          "height": 139,
+          "bytes": 11386
+        },
+        {
+          "path": "images/optimized/4b493780786aace6-960.webp",
+          "width": 960,
+          "height": 279,
+          "bytes": 30926
+        }
+      ]
+    },
+    "images/papers/steering-law-survey-2027.jpg": {
+      "fingerprint": "72db349c30e0868fd777292eac2868eac57253cdb6a633e9cc86974fc08b5978",
+      "role": "paper",
+      "original_bytes": 122512,
+      "width": 1342,
+      "height": 578,
+      "variants": [
+        {
+          "path": "images/optimized/72db349c30e0868f-480.webp",
+          "width": 480,
+          "height": 207,
+          "bytes": 12554
+        },
+        {
+          "path": "images/optimized/72db349c30e0868f-960.webp",
+          "width": 960,
+          "height": 413,
+          "bytes": 31786
         }
       ]
     },

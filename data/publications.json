@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-23",
   "sources": {
     "dblp": {
       "profile": "https://dblp.org/pid/55/1198.html",
@@ -28,6 +28,138 @@
     }
   },
   "publications": [
+    {
+      "id": "gaze-multimodal-review-2027",
+      "title": "A Systematic Review of Gaze in Multimodal Interaction: Tasks, Responsibility Allocation, and Evaluation Evidence",
+      "authors": [
+        "Xuning Hu",
+        "Xinan Yan",
+        "Yifan Qi",
+        "Yichuan Zhang",
+        "Yushi Wei",
+        "Hai-Ning Liang"
+      ],
+      "year": 2027,
+      "venue": "Proceedings of the CHI Conference on Human Factors in Computing Systems",
+      "display_venue": "ACM CHI 2027",
+      "kind": "conference",
+      "status": "accepted",
+      "doi": "",
+      "url": "https://chi2027.acm.org/",
+      "sources": [
+        "https://chi2027.acm.org/"
+      ],
+      "urls": [
+        "https://chi2027.acm.org/"
+      ],
+      "topics": [
+        "interaction-tech"
+      ],
+      "image": {
+        "path": "images/papers/gaze-multimodal-review-2027.jpg",
+        "kind": "figure-01",
+        "source": "Author-provided ACM CHI 2027 accepted paper summary (2026-12-23)",
+        "caption": "Fig. 1. Overview of the review framework, connecting interaction tasks, multimodal design, and evaluation."
+      },
+      "pdf": null,
+      "oa_pdfs": [],
+      "download_label": "Hu-CHI27-GazeMultimodalReview",
+      "full_text_access": "withheld",
+      "event": "ACM CHI 2027",
+      "event_start_date": "2027-05-10",
+      "event_end_date": "2027-05-14",
+      "event_date_source": "https://chi2027.acm.org/",
+      "bibtex": "@inproceedings{Hu2027GazeMultimodalReview,\n  author = {Hu, Xuning and Yan, Xinan and Qi, Yifan and Zhang, Yichuan and Wei, Yushi and Liang, Hai-Ning},\n  title = {A Systematic Review of Gaze in Multimodal Interaction: Tasks, Responsibility Allocation, and Evaluation Evidence},\n  booktitle = {Proceedings of the CHI Conference on Human Factors in Computing Systems},\n  series = {CHI '27},\n  year = {2027},\n  publisher = {Association for Computing Machinery},\n  note = {Accepted to ACM CHI 2027}\n}\n",
+      "catalog_added_on": "2026-12-23"
+    },
+    {
+      "id": "social-ai-blv-vr-exhibitions-2027",
+      "title": "More Than One Voice: Exploring Social AI for Blind and Low-Vision Users in VR Exhibitions",
+      "authors": [
+        "Jingling Zhang",
+        "Yuhe Qin",
+        "Ruowen Niu",
+        "Hai-Ning Liang",
+        "Rachel L. Franz"
+      ],
+      "year": 2027,
+      "venue": "Proceedings of the CHI Conference on Human Factors in Computing Systems",
+      "display_venue": "ACM CHI 2027",
+      "kind": "conference",
+      "status": "accepted",
+      "doi": "",
+      "url": "https://chi2027.acm.org/",
+      "sources": [
+        "https://chi2027.acm.org/"
+      ],
+      "urls": [
+        "https://chi2027.acm.org/"
+      ],
+      "topics": [
+        "accessibility",
+        "ai",
+        "interaction-tech"
+      ],
+      "image": {
+        "path": "images/papers/social-ai-blv-vr-exhibitions-2027.jpg",
+        "kind": "figure-01",
+        "source": "Author-provided ACM CHI 2027 accepted paper summary (2026-12-23)",
+        "caption": "Fig. 1. Overview of the VR exhibition technology probe and the two user studies."
+      },
+      "pdf": null,
+      "oa_pdfs": [],
+      "download_label": "Zhang-CHI27-SocialAIBLVVR",
+      "full_text_access": "withheld",
+      "event": "ACM CHI 2027",
+      "event_start_date": "2027-05-10",
+      "event_end_date": "2027-05-14",
+      "event_date_source": "https://chi2027.acm.org/",
+      "bibtex": "@inproceedings{Zhang2027MoreThanOneVoice,\n  author = {Zhang, Jingling and Qin, Yuhe and Niu, Ruowen and Liang, Hai-Ning and Franz, Rachel L.},\n  title = {More Than One Voice: Exploring Social AI for Blind and Low-Vision Users in VR Exhibitions},\n  booktitle = {Proceedings of the CHI Conference on Human Factors in Computing Systems},\n  series = {CHI '27},\n  year = {2027},\n  publisher = {Association for Computing Machinery},\n  note = {Accepted to ACM CHI 2027}\n}\n",
+      "catalog_added_on": "2026-12-23"
+    },
+    {
+      "id": "steering-law-survey-2027",
+      "title": "Steering Law Research in Interactive Systems: A Systematic Survey of Models, Tasks, Contexts, and Measures",
+      "authors": [
+        "Yushi Wei",
+        "Zhengqi Shen",
+        "Mohammadreza Amini",
+        "Anil Ufuk Batmaz",
+        "Hai-Ning Liang"
+      ],
+      "year": 2027,
+      "venue": "Proceedings of the CHI Conference on Human Factors in Computing Systems",
+      "display_venue": "ACM CHI 2027",
+      "kind": "conference",
+      "status": "accepted",
+      "doi": "",
+      "url": "https://chi2027.acm.org/",
+      "sources": [
+        "https://chi2027.acm.org/"
+      ],
+      "urls": [
+        "https://chi2027.acm.org/"
+      ],
+      "topics": [
+        "interaction-tech"
+      ],
+      "image": {
+        "path": "images/papers/steering-law-survey-2027.jpg",
+        "kind": "figure-03",
+        "source": "Author-provided ACM CHI 2027 accepted paper summary (2026-12-23)",
+        "caption": "Fig. 3. Relationship between primary study aims and steering law usage across 170 user study records."
+      },
+      "pdf": null,
+      "oa_pdfs": [],
+      "download_label": "Wei-CHI27-SteeringLawSurvey",
+      "full_text_access": "withheld",
+      "event": "ACM CHI 2027",
+      "event_start_date": "2027-05-10",
+      "event_end_date": "2027-05-14",
+      "event_date_source": "https://chi2027.acm.org/",
+      "bibtex": "@inproceedings{Wei2027SteeringLawSurvey,\n  author = {Wei, Yushi and Shen, Zhengqi and Amini, Mohammadreza and Batmaz, Anil Ufuk and Liang, Hai-Ning},\n  title = {Steering Law Research in Interactive Systems: A Systematic Survey of Models, Tasks, Contexts, and Measures},\n  booktitle = {Proceedings of the CHI Conference on Human Factors in Computing Systems},\n  series = {CHI '27},\n  year = {2027},\n  publisher = {Association for Computing Machinery},\n  note = {Accepted to ACM CHI 2027}\n}\n",
+      "catalog_added_on": "2026-12-23"
+    },
     {
       "id": "immersee-2027",
       "title": "ImmerSee: Viewpoint-Adaptive Visual Enhancement for Point Cloud Perception in Virtual Reality",

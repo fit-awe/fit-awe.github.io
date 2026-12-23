@@ -1,5 +1,19 @@
 [
   {
+    "id": "chi-2027-three-papers-accepted",
+    "date": "2026-12-23",
+    "date_basis": "announcement",
+    "text": "Three papers involving FIT-AWE Lab have been accepted to ACM CHI 2027: a systematic review of gaze in multimodal interaction led by Xuning Hu, a study on social AI for blind and low-vision users in VR exhibitions by Jingling Zhang and colleagues, and a systematic survey of steering law research led by Yushi Wei.",
+    "source": "https://fit-awe.github.io/publications/?q=CHI27",
+    "source_label": "View CHI 2027 papers ↗",
+    "extra_sources": [
+      {
+        "url": "https://chi2027.acm.org/",
+        "label": "View conference ↗"
+      }
+    ]
+  },
+  {
     "id": "paper-immersee-2027",
     "paper_id": "immersee-2027",
     "date": "2026-12-16",
